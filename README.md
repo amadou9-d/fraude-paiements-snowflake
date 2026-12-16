@@ -163,6 +163,3 @@ fraude-paiements-snowflake/
 - **Jeu de données** : E. A. Lopez-Rojas, *Synthetic Financial Datasets For Fraud Detection* (PaySim), Kaggle, sous licence CC BY-SA 4.0 : https://www.kaggle.com/datasets/ealaxi/paysim1
 - **Article de référence** : E. A. Lopez-Rojas, A. Elmir et S. Axelsson, « PaySim: A financial mobile money simulator for fraud detection », *28th European Modeling and Simulation Symposium (EMSS)*, 2016 : https://msc-les.org/proceedings/emss/emss2016/emss2016_249.html
 
----
-
-Projet réalisé par **Amadou Diallo**, Data Analyst / Data Scientist.
