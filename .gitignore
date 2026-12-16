@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Données (trop volumineuses pour GitHub)
+data/*
+!data/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

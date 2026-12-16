@@ -1,0 +1,10 @@
+snowflake-connector-python[pandas]
+snowflake-snowpark-python
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+python-dotenv
+jupyter
