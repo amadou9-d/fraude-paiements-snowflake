@@ -1,0 +1,21 @@
+STEP,TYPE,AMOUNT,NAME_ORIG,NAME_DEST,OLDBALANCE_ORIG,NEWBALANCE_ORIG,OLDBALANCE_DEST,NEWBALANCE_DEST,HEURE,NB_TX_DEST_AVANT,SCORE_FRAUDE,IS_FRAUD,PRINCIPAUX_FACTEURS
+363,TRANSFER,2115503.99,C34164934,C76366495,2115503.99,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+243,TRANSFER,5044147.53,C1739527181,C1704299654,5044147.53,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+291,TRANSFER,2324907.08,C1426577344,C1833411414,2324907.08,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+651,TRANSFER,2935952.76,C135132555,C409217818,2935952.76,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+219,TRANSFER,2312944.11,C1091954556,C2120902044,2312944.11,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+171,TRANSFER,6501296.36,C612440112,C1415278169,6501296.36,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+603,TRANSFER,4099382.36,C371063342,C1426227397,4099382.36,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+171,TRANSFER,2754740.54,C99753762,C1760625669,2754740.54,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+531,TRANSFER,3547485.43,C1934752840,C221266057,3547485.43,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+315,TRANSFER,4713935.64,C1800396600,C68101846,4713935.64,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+579,TRANSFER,3085336.66,C162812306,C2127407367,3085336.66,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+531,TRANSFER,6392800.85,C1354536718,C927202154,6392800.85,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+363,TRANSFER,7703574.71,C219294261,C1925673449,7703574.71,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+675,TRANSFER,2772043.9,C48717380,C230089691,2772043.9,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+483,TRANSFER,3488355.65,C1713336918,C1279746199,3488355.65,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+603,TRANSFER,2319926.01,C797588864,C510193996,2319926.01,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+555,TRANSFER,2100951.58,C147671870,C1370256031,2100951.58,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+387,TRANSFER,10000000.0,C239857977,C1021550383,14892193.09,4892193.09,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+195,TRANSFER,2031464.82,C2095225701,C879181600,2031464.82,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+698,TRANSFER,2184556.65,C1385022604,C1641999884,2184556.65,0.0,0.0,0.0,2.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; solde de l'émetteur avant

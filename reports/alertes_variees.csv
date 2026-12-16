@@ -1,0 +1,11 @@
+STEP,TYPE,AMOUNT,NAME_ORIG,NAME_DEST,OLDBALANCE_ORIG,NEWBALANCE_ORIG,OLDBALANCE_DEST,NEWBALANCE_DEST,HEURE,NB_TX_DEST_AVANT,SCORE_FRAUDE,IS_FRAUD,PRINCIPAUX_FACTEURS
+363,TRANSFER,2115503.99,C34164934,C76366495,2115503.99,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+243,TRANSFER,5044147.53,C1739527181,C1704299654,5044147.53,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+291,TRANSFER,2324907.08,C1426577344,C1833411414,2324907.08,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+651,TRANSFER,2935952.76,C135132555,C409217818,2935952.76,0.0,0.0,0.0,3.0,0.0,1.0,1,soldes du destinataire nuls ; montant ; heure de la transaction
+742,CASH_OUT,303846.74,C1148860488,C846260566,303846.74,0.0,343660.89,647507.63,22.0,1.0,0.9388,1,solde de l'émetteur avant ; heure de la transaction ; montant
+513,CASH_OUT,217506.28,C1899106071,C1046276504,217506.28,0.0,78480.8,295987.08,9.0,1.0,0.9328,1,solde de l'émetteur avant ; montant ; solde du destinataire avant
+537,CASH_OUT,26481.25,C208199068,C1904322081,26481.25,0.0,1119942.48,1146423.73,9.0,9.0,0.8137,1,montant ; solde de l'émetteur avant ; solde émetteur nul
+157,TRANSFER,2717.54,C1806396673,C1381058890,3016.0,298.46,0.0,0.0,13.0,0.0,0.9997,0,soldes du destinataire nuls ; solde de l'émetteur avant ; solde du destinataire après
+2,CASH_OUT,45458.81,C734275312,C434091818,45664.93,206.12,63112.23,108571.04,2.0,1.0,0.998,0,heure de la transaction ; solde de l'émetteur avant ; montant
+14,CASH_OUT,766683.03,C631412994,C26039154,714813.0,0.0,87470.51,854153.54,14.0,2.0,0.9979,0,montant ; solde de l'émetteur avant ; solde du destinataire après
